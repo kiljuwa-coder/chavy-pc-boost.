@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#242329">
+<meta name="robots" content="noindex, nofollow">
+<title>CHAVY — PC BOOST</title>
+<style>
+:root{--yellow:#ffd400;--ice:#9deaff;--black:#050b12;--outer:#111c2a;--muted:#a9bac8;--line:#263c50}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#234b68 0%,transparent 48%),var(--outer);color:#f3f9ff;font-family:Arial,Helvetica,sans-serif}
+.garland{height:28px;position:relative;background:#050b12;border-bottom:1px solid #274257;display:flex;justify-content:space-around;align-items:flex-start;padding:0 5%;z-index:11}.garland:before{content:'';position:absolute;left:0;right:0;top:0;height:14px;border-bottom:2px solid #9deaff;border-radius:0 0 50% 50%;opacity:.65}.bulb{width:9px;height:13px;border-radius:50%;background:#ffd400;box-shadow:0 0 10px #ffd400;position:relative;margin-top:8px;animation:glow 1.8s infinite alternate}.bulb:nth-child(3n){background:#9deaff;box-shadow:0 0 10px #9deaff;animation-delay:.5s}.bulb:nth-child(2n){animation-delay:1s}@keyframes glow{to{opacity:.35;filter:brightness(.7)}}.balance{position:fixed;right:18px;bottom:18px;z-index:30;background:#07111d;border:1px solid #9deaff;color:#eafaff;border-radius:8px;padding:12px 15px;box-shadow:0 8px 25px #0008;font-size:12px;font-weight:bold}.balance strong{color:#ffd400;font-size:17px;margin-left:6px}.earn-tip{display:block;color:#9eb8c8;font-size:9px;font-weight:normal;margin-top:4px}header{height:78px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#07111deF;border-bottom:1px solid #29465b;position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
+.brand{font-size:22px;font-weight:1000;letter-spacing:2px;color:var(--yellow)}.brand small{color:#777;font-size:10px;display:block;letter-spacing:4px;margin-top:3px}
+nav{display:flex;gap:30px}nav a{font-size:11px;letter-spacing:1.5px;font-weight:bold;color:#d0cec4;text-decoration:none}nav a:hover{color:var(--yellow)}
+.hero{padding:65px 6% 60px}.hero-panel{max-width:1250px;min-height:480px;margin:auto;border-radius:48px;background:linear-gradient(145deg,#07111c,#020609);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 24px;border:1px solid #31546c;box-shadow:inset 0 0 80px #79dfff0b}
+.circuit{position:absolute;inset:0;width:100%;height:100%;opacity:.55}.hero-content{position:relative;z-index:1}.symbol{font-size:clamp(72px,13vw,145px);line-height:.85;font-weight:1000;letter-spacing:-10px;color:var(--yellow);text-shadow:0 0 25px #ffd40018;margin-bottom:28px;transform:skew(-9deg)}
+.kicker{font-size:11px;letter-spacing:5px;color:var(--ice);font-weight:900}.winter-label{display:inline-block;margin-bottom:15px;padding:7px 12px;border:1px solid #5b9ab7;border-radius:3px;color:var(--ice);font-size:10px;font-weight:900;letter-spacing:2px;background:#8bdfff0b}.snow{position:fixed;inset:0;pointer-events:none;z-index:20;overflow:hidden;color:#d9f6ff;opacity:.5;font-size:18px}.snow span{position:absolute;top:-30px;animation:fall linear infinite;text-shadow:0 0 9px #bdefff;pointer-events:auto;cursor:pointer;user-select:none;transition:transform .15s,color .15s}.snow span:hover{color:#ffd400;transform:scale(1.5)}.snow span:nth-child(1){left:8%;animation-duration:13s}.snow span:nth-child(2){left:23%;animation-duration:17s;animation-delay:-5s}.snow span:nth-child(3){left:42%;animation-duration:15s;animation-delay:-9s}.snow span:nth-child(4){left:66%;animation-duration:18s;animation-delay:-3s}.snow span:nth-child(5){left:84%;animation-duration:14s;animation-delay:-7s}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}.hero h1{font-size:clamp(30px,5vw,58px);letter-spacing:3px;margin:17px 0 12px;font-weight:1000}.hero h1 span{color:var(--yellow)}.hero p{max-width:590px;margin:0 auto 28px;color:#aaa99e;line-height:1.7;font-size:14px}
+.btn{display:inline-block;background:var(--yellow);color:#080808;text-decoration:none;padding:15px 25px;font-size:11px;font-weight:1000;letter-spacing:1.5px;border-radius:3px;transition:.2s;border:none;cursor:pointer}.btn:hover{transform:translateY(-3px);box-shadow:0 8px 24px #ffd40030}
+section{padding:50px 7% 85px}.heading{text-align:center;margin-bottom:32px}.heading small{font-size:10px;letter-spacing:4px;color:var(--yellow);font-weight:bold}.heading h2{font-size:38px;letter-spacing:2px;margin:12px 0}.heading p{color:var(--muted);font-size:13px}
+.catalog{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.card{background:linear-gradient(145deg,#101f2d,#070e16);border:1px solid #29465b;border-radius:18px;padding:24px 21px;position:relative;overflow:hidden;min-height:290px;display:flex;flex-direction:column;transition:.22s}.card:hover{border-color:var(--yellow);transform:translateY(-5px)}.card:after{content:"";position:absolute;width:110px;height:110px;right:-65px;top:-65px;border:1px solid #6c5e0b;transform:rotate(45deg);box-shadow:0 0 0 12px #ffd40008,0 0 0 24px #ffd40005;pointer-events:none}
+.index{color:#777568;font-size:10px;letter-spacing:3px;font-weight:bold}.mini-mark{color:var(--yellow);font-size:25px;font-weight:1000;letter-spacing:-2px;margin-top:25px}.old-price{color:#8fa3b1;font-size:13px;text-decoration:line-through;margin:7px 0 2px}.price{color:var(--yellow);font-size:30px;font-weight:1000;letter-spacing:-1px;margin:2px 0 5px}.discount{display:inline-block;color:#07111c;background:var(--ice);font-size:9px;font-weight:1000;letter-spacing:1px;padding:5px 8px;border-radius:3px;margin-bottom:7px;width:fit-content}.card h3{font-size:24px;letter-spacing:1px;margin:8px 0 12px}.card p{font-size:12px;color:#aaa99e;line-height:1.7;min-height:62px;margin:0}.line{height:2px;width:38px;background:var(--yellow);margin:18px 0}
+.card-actions{margin-top:auto;display:flex;gap:8px;align-items:center}
+.btn-details{flex:1;background:transparent;border:1px solid #3c607a;color:#eafaff;padding:11px 10px;font-size:10px;font-weight:900;letter-spacing:1.2px;border-radius:4px;cursor:pointer;transition:.2s;text-transform:uppercase}.btn-details:hover{border-color:var(--ice);color:var(--ice);background:#9deaff12}
+.btn-buy{flex:1;background:var(--yellow);border:1px solid var(--yellow);color:#07111c;padding:11px 10px;font-size:10px;font-weight:1000;letter-spacing:1.2px;border-radius:4px;cursor:pointer;transition:.2s;text-transform:uppercase}.btn-buy:hover{transform:translateY(-2px);box-shadow:0 6px 18px #ffd40038}
+
+/* Модальные окна */
+.modal-overlay{position:fixed;inset:0;background:rgba(2,6,11,0.82);backdrop-filter:blur(8px);z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .22s ease}
+.modal-overlay.active{opacity:1;pointer-events:auto}
+.modal{background:linear-gradient(145deg,#101f2d,#070e16);border:1px solid #31546c;border-radius:20px;padding:32px 28px;max-width:480px;width:100%;position:relative;box-shadow:0 24px 60px #000b,inset 0 0 40px #9deaff08;transform:translateY(16px) scale(0.97);transition:transform .22s ease}
+.modal-overlay.active .modal{transform:translateY(0) scale(1)}
+.modal-close{position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:6px;background:#0a1521;border:1px solid #29465b;color:#a9bac8;font-size:18px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.2s}.modal-close:hover{border-color:var(--yellow);color:var(--yellow)}
+.modal-badge{font-size:10px;letter-spacing:3px;color:var(--ice);font-weight:900;text-transform:uppercase;margin-bottom:8px}
+.modal-title{font-size:28px;font-weight:1000;letter-spacing:1px;margin:0 0 12px;color:#fff}
+.modal-desc{font-size:13px;color:#c3d2dd;line-height:1.7;margin:0 0 18px}
+.modal-features{list-style:none;padding:0;margin:0 0 24px;border-top:1px solid #203749}
+.modal-features li{padding:10px 0;border-bottom:1px solid #203749;font-size:12px;color:#e5f2fa;display:flex;align-items:flex-start;gap:10px;line-height:1.5}
+.modal-features li::before{content:"✦";color:var(--yellow);font-size:11px;margin-top:2px;flex-shrink:0}
+.modal-footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.modal-price-wrap .old-price{margin:0;font-size:12px}.modal-price-wrap .price{margin:0;font-size:26px}
+
+/* Центрированное окно «Купить» */
+.modal-buy{text-align:center;max-width:400px;padding:34px 24px;max-height:92vh;overflow-y:auto}
+.modal-buy .modal-title{font-size:30px;margin-bottom:10px}
+.modal-buy .buy-price-box{margin:18px 0 26px}
+.modal-buy .old-price{font-size:14px;margin:0 0 4px}
+.modal-buy .price{font-size:44px;margin:0 0 10px}
+.modal-buy .discount{margin:0 auto}
+.buy-instruction{background:#091420;border:1px solid #29465b;border-radius:12px;padding:16px;margin:0 0 24px;text-align:center}
+.buy-alert{color:var(--yellow);font-size:12px;font-weight:1000;letter-spacing:.6px;margin-bottom:12px}
+.buy-desc-box{background:#050c14;border:1px dashed #3b607a;border-radius:8px;padding:12px}
+.buy-desc-label{font-size:11px;color:#a9bac8;margin-bottom:8px}
+.buy-version-slot{min-height:26px;border-radius:5px;background:#0a1826;border:1px solid #203749;display:flex;align-items:center;justify-content:center;color:#eafaff;font-size:13px;font-weight:bold;padding:4px 10px}
+.buy-example-wrap{margin-top:12px;text-align:center}
+.buy-example-label{font-size:11px;color:#a9bac8;margin-bottom:8px}
+.buy-example-img{width:100%;max-height:220px;object-fit:contain;border-radius:8px;border:1px solid #31546c;background:#fff;cursor:zoom-in;transition:transform .2s}
+.buy-example-img:hover{transform:scale(1.02);border-color:var(--yellow)}
+.img-lightbox{position:fixed;inset:0;background:rgba(2,6,11,0.92);z-index:200;display:flex;align-items:center;justify-content:center;padding:18px;opacity:0;pointer-events:none;transition:opacity .2s}
+.img-lightbox.active{opacity:1;pointer-events:auto}
+.img-lightbox img{max-width:95%;max-height:90vh;border-radius:10px;border:1px solid #31546c;box-shadow:0 20px 60px #000c}
+.btn-pay{display:inline-flex;align-items:center;justify-content:center;width:100%;background:var(--yellow);color:#07111c;text-decoration:none;padding:16px 24px;font-size:12px;font-weight:1000;letter-spacing:1.5px;border-radius:6px;transition:.2s;text-transform:uppercase}.btn-pay:hover{transform:translateY(-2px);box-shadow:0 10px 26px #ffd40040}
+
+.about{max-width:820px;margin:auto;text-align:center;background:linear-gradient(145deg,#101f2d,#070e16);border:1px solid #29465b;border-radius:20px;padding:35px 28px;position:relative;overflow:hidden}.about h2{letter-spacing:2px}.about p{color:#aaa99e;font-size:13px;line-height:1.8}
+footer{padding:24px 7%;border-top:1px solid #29465b;display:flex;justify-content:space-between;color:#8eacbf;font-size:10px;letter-spacing:1.5px}footer b{color:var(--yellow)}
+@media(max-width:900px){.catalog{grid-template-columns:repeat(2,1fr)}.hero-panel{min-height:430px}}@media(max-width:560px){header{padding:0 5%;height:68px}nav{gap:14px}nav a{font-size:9px}.hero{padding:25px 4% 35px}.hero-panel{border-radius:28px;min-height:430px}.symbol{letter-spacing:-6px}.catalog{grid-template-columns:1fr}.card{min-height:250px}section{padding:40px 5% 60px}.heading h2{font-size:30px}footer{flex-direction:column;gap:10px;text-align:center}}
+</style></head>
+<body>
+<div class="garland" aria-hidden="true"><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i><i class="bulb"></i></div>
+<div class="snow" id="snowflakes"><span>❄</span><span>✦</span><span>❄</span><span>✧</span><span>❄</span><span>❄</span><span>✦</span><span>❄</span></div>
+<div class="balance">ТВОЙ БАЛАНС <strong id="balanceValue">0,00 €</strong><span class="earn-tip">Нажимай на снежинки: +0,01 € за клик</span></div>
+<header><div class="brand">CHAVY<small>PC BOOST</small></div><nav><a href="#catalog">КАТАЛОГ</a><a href="#about">О ПРОЕКТЕ</a></nav></header>
+<main>
+<div class="hero"><div class="hero-panel">
+<svg class="circuit" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#51480c" stroke-width="2">
+<path d="M0 130 210 0h210v90l-95 75H190L0 300M530 0v115l-70 55v130l-95 70v150M760 0v80l-90 80v80h-80l-70 60v120l-90 100M1200 100H990l-70 60v110l-130 90v160M1200 400 1030 520M0 430l170-110h110l80-70M390 0v60l-60 55"/>
+</svg>
+<div class="hero-content"><div class="winter-label">❄ WINTER UPDATE 2026 ❄</div><div class="symbol">CF</div><div class="kicker">PC BOOST PROJECT</div><h1>CHAVY <span>PERFORMANCE</span></h1><p>Настрой свой ПК. Раскрой его потенциал. Выбери подходящее направление CHAVY для оптимизации и комфортной игры.</p><a class="btn" href="#catalog">ОТКРЫТЬ КАТАЛОГ&nbsp; ↘</a></div>
+</div></div>
+<section id="catalog"><div class="heading"><small>CHOOSE YOUR VERSION</small><h2>КАТАЛОГ CHAVY</h2><p>Четыре направления. Один стиль.</p></div>
+<div class="catalog">
+<article class="card"><div class="index">01 / START</div><div class="mini-mark">CF</div><h3>CHAVY FPS</h3><div class="old-price">1,00 €</div><div class="price">0,65 €</div><div class="discount">−35% СКИДКА</div><p>Базовое направление для начала оптимизации Windows и игрового ПК.</p><div class="line"></div><div class="card-actions"><button class="btn-details" data-product="fps">Подробнее</button><button class="btn-buy" data-product="fps">Купить</button></div></article>
+<article class="card"><div class="index">02 / COMPETITIVE</div><div class="mini-mark">CFN</div><h3>CHAVY FNCS</h3><div class="old-price">2,50 €</div><div class="price">1,63 €</div><div class="discount">−35% СКИДКА</div><p>Отдельное направление для Fortnite и соревновательного игрового процесса.</p><div class="line"></div><div class="card-actions"><button class="btn-details" data-product="fncs">Подробнее</button><button class="btn-buy" data-product="fncs">Купить</button></div></article>
+<article class="card"><div class="index">03 / ADVANCED</div><div class="mini-mark">CP</div><h3>CHAVY PRO</h3><div class="old-price">5,00 €</div><div class="price">3,25 €</div><div class="discount">−35% СКИДКА</div><p>Расширенный подход к настройке системы для требовательных пользователей.</p><div class="line"></div><div class="card-actions"><button class="btn-details" data-product="pro">Подробнее</button><button class="btn-buy" data-product="pro">Купить</button></div></article>
+<article class="card"><div class="index">04 / PREMIUM</div><div class="mini-mark">CG</div><h3>CHAVY GOLD</h3><div class="old-price">7,00 €</div><div class="price">4,55 €</div><div class="discount">−35% СКИДКА</div><p>Премиальная версия проекта для тех, кто хочет максимум внимания к настройке ПК.</p><div class="line"></div><div class="card-actions"><button class="btn-details" data-product="gold">Подробнее</button><button class="btn-buy" data-product="gold">Купить</button></div></article>
+</div></section>
+<section id="about"><div class="about"><div class="kicker">❄ WINTER EDITION ❄</div><h2>THE PROJECT RETURNS.</h2><p>Первая версия проекта появилась около двух лет назад. Теперь CHAVY возвращается с обновлённым визуальным стилем и четырьмя направлениями. Добро пожаловать обратно.</p></div></section>
+</main>
+
+<!-- Модальное окно: Подробнее -->
+<div class="modal-overlay" id="detailsModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="detailsTitle">
+    <button class="modal-close" type="button" data-close aria-label="Закрыть">&times;</button>
+    <div class="modal-badge" id="detailsBadge"></div>
+    <h3 class="modal-title" id="detailsTitle"></h3>
+    <p class="modal-desc" id="detailsDesc"></p>
+    <ul class="modal-features" id="detailsFeatures"></ul>
+    <div class="modal-footer">
+      <div class="modal-price-wrap">
+        <div class="old-price" id="detailsOldPrice"></div>
+        <div class="price" id="detailsPrice"></div>
+      </div>
+      <button class="btn" type="button" id="detailsBuyBtn">КУПИТЬ</button>
+    </div>
+  </div>
+</div>
+
+<!-- Модальное окно: Купить -->
+<div class="modal-overlay" id="buyModal" aria-hidden="true">
+  <div class="modal modal-buy" role="dialog" aria-modal="true" aria-labelledby="buyTitle">
+    <button class="modal-close" type="button" data-close aria-label="Закрыть">&times;</button>
+    <div class="modal-badge">ОФОРМЛЕНИЕ ЗАКАЗА</div>
+    <h3 class="modal-title" id="buyTitle"></h3>
+    <div class="buy-price-box">
+      <div class="old-price" id="buyOldPrice"></div>
+      <div class="price" id="buyPrice"></div>
+      <div class="discount">−35% СКИДКА</div>
+    </div>
+    <div class="buy-instruction">
+      <div class="buy-alert">Обязательно указать свой Discord</div>
+      <div class="buy-desc-box">
+        <div class="buy-desc-label">В описании доната укажите версию буста (пример: <b>Chavyy fncs</b>):</div>
+        <div class="buy-version-slot" id="buyVersionSlot" aria-label="Версия (пока пустая)"></div>
+      </div>
+      <div class="buy-example-wrap">
+        <div class="buy-example-label">Пример заполнения на DonationAlerts:</div>
+        <img class="buy-example-img" id="buyExampleImg" src="1000011608.jpg" alt="Пример заполнения доната Chavyy">
+      </div>
+    </div>
+    <a class="btn-pay" id="payLink" href="https://www.donationalerts.com/r/chavyy">КУПИТЬ</a>
+  </div>
+</div>
+
+
+<div class="img-lightbox" id="imgLightbox" aria-hidden="true">
+  <img id="imgLightboxPic" src="" alt="Увеличенный пример">
+</div>
+<script>
+(function(){
+  const key = "chavy_demo_balance_cents";
+  let cents = Number(localStorage.getItem(key) || 0);
+  const output = document.getElementById("balanceValue");
+  function render(){ output.textContent = (cents / 100).toFixed(2).replace(".", ",") + " €"; }
+  document.querySelectorAll("#snowflakes span").forEach(function(flake){
+    flake.addEventListener("click", function(){
+      cents += 1;
+      localStorage.setItem(key, String(cents));
+      render();
+      flake.animate([{transform:"scale(1)",opacity:1},{transform:"scale(2.2)",opacity:0}],{duration:280});
+      flake.style.opacity = "0";
+      setTimeout(function(){ flake.style.opacity = ".5"; }, 320);
+    });
+  });
+  render();
+
+  const products = {
+    fps: {
+      badge: "01 / START",
+      name: "CHAVY FPS",
+      oldPrice: "1,00 €",
+      price: "0,65 €",
+      desc: "Базовое направление для начала оптимизации Windows и игрового ПК. Подойдёт тем, кто хочет убрать лишнюю нагрузку и получить более плавную картинку.",
+      features: [
+        "Базовая очистка и отключение лишних служб Windows",
+        "Оптимизация электропитания и автозагрузки",
+        "Стартовые настройки для стабильного FPS"
+      ],
+      payUrl: "https://www.donationalerts.com/r/chavyy"
+    },
+    fncs: {
+      badge: "02 / COMPETITIVE",
+      name: "CHAVY FNCS",
+      oldPrice: "2,50 €",
+      price: "1,63 €",
+      desc: "Отдельное направление для Fortnite и соревновательного игрового процесса с акцентом на минимальную задержку ввода и стабильность кадров.",
+      features: [
+        "Снижение задержки ввода (input lag)",
+        "Оптимизация параметров специально под Fortnite",
+        "Настройка стабильности в тяжёлых эндгеймах"
+      ],
+      payUrl: "https://www.donationalerts.com/r/chavyy"
+    },
+    pro: {
+      badge: "03 / ADVANCED",
+      name: "CHAVY PRO",
+      oldPrice: "5,00 €",
+      price: "3,25 €",
+      desc: "Расширенный подход к настройке системы для требовательных пользователей, которым важна глубокая проработка производительности ПК.",
+      features: [
+        "Всё из базового пакета CHAVY FPS",
+        "Расширенная настройка параметров видеокарты и Windows",
+        "Оптимизация сетевого стека для стабильного пинга"
+      ],
+      payUrl: "https://www.donationalerts.com/r/chavyy"
+    },
+    gold: {
+      badge: "04 / PREMIUM",
+      name: "CHAVY GOLD",
+      oldPrice: "7,00 €",
+      price: "4,55 €",
+      desc: "Премиальная версия проекта для тех, кто хочет максимум внимания к настройке ПК и полный комплекс оптимизаций.",
+      features: [
+        "Полный комплекс настроек из версий FPS, FNCS и PRO",
+        "Максимальная тонкая оптимизация системы под задачи игрока",
+        "Приоритетное внимание к деталям конфигурации ПК"
+      ],
+      payUrl: "https://www.donationalerts.com/r/chavyy"
+    }
+  };
+
+  const detailsModal = document.getElementById("detailsModal");
+  const buyModal = document.getElementById("buyModal");
+  let currentProductId = null;
+
+  function openModal(el){
+    el.classList.add("active");
+    el.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeModals(){
+    [detailsModal, buyModal].forEach(function(el){
+      el.classList.remove("active");
+      el.setAttribute("aria-hidden", "true");
+    });
+    document.body.style.overflow = "";
+  }
+
+  function showDetails(id){
+    const p = products[id];
+    if(!p) return;
+    currentProductId = id;
+    document.getElementById("detailsBadge").textContent = p.badge;
+    document.getElementById("detailsTitle").textContent = p.name;
+    document.getElementById("detailsDesc").textContent = p.desc;
+    document.getElementById("detailsOldPrice").textContent = p.oldPrice;
+    document.getElementById("detailsPrice").textContent = p.price;
+    const list = document.getElementById("detailsFeatures");
+    list.innerHTML = p.features.map(function(item){ return "<li>" + item + "</li>"; }).join("");
+    openModal(detailsModal);
+  }
+
+  function showBuy(id){
+    const p = products[id];
+    if(!p) return;
+    currentProductId = id;
+    document.getElementById("buyTitle").textContent = p.name;
+    document.getElementById("buyOldPrice").textContent = p.oldPrice;
+    document.getElementById("buyPrice").textContent = p.price;
+    document.getElementById("buyVersionSlot").textContent = "";
+    document.getElementById("payLink").setAttribute("href", p.payUrl);
+    closeModals();
+    openModal(buyModal);
+  }
+
+  document.querySelectorAll(".btn-details").forEach(function(btn){
+    btn.addEventListener("click", function(){ showDetails(btn.dataset.product); });
+  });
+
+  document.querySelectorAll(".btn-buy").forEach(function(btn){
+    btn.addEventListener("click", function(){ showBuy(btn.dataset.product); });
+  });
+
+  document.getElementById("detailsBuyBtn").addEventListener("click", function(){
+    if(currentProductId) showBuy(currentProductId);
+  });
+
+  document.querySelectorAll("[data-close]").forEach(function(btn){
+    btn.addEventListener("click", closeModals);
+  });
+
+  [detailsModal, buyModal].forEach(function(overlay){
+    overlay.addEventListener("click", function(e){
+      if(e.target === overlay) closeModals();
+    });
+  });
+
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape") closeModals();
+  });
+  const buyExampleImg = document.getElementById("buyExampleImg");
+  const imgLightbox = document.getElementById("imgLightbox");
+  const imgLightboxPic = document.getElementById("imgLightboxPic");
+  if(buyExampleImg && imgLightbox && imgLightboxPic){
+    buyExampleImg.addEventListener("click", function(){
+      imgLightboxPic.src = buyExampleImg.src;
+      imgLightbox.classList.add("active");
+      imgLightbox.setAttribute("aria-hidden", "false");
+    });
+    imgLightbox.addEventListener("click", function(){
+      imgLightbox.classList.remove("active");
+      imgLightbox.setAttribute("aria-hidden", "true");
+    });
+  }
+})();
+</script>
+<footer><div>© 2026 <b>CHAVY</b> / PC BOOST</div><div>BUILT FOR PERFORMANCE</div></footer>
+</body></html>
